@@ -23,6 +23,7 @@ Meu nome é Rafael.
 - Exercícios de Estruturas de Dados
 - Projetos acadêmicos
 - Desenvolvimento Web
+- Desenvolvimento de Jogos
 
 ## 📫 Contato
 
