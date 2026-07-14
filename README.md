@@ -19,9 +19,9 @@ Meu nome é Rafael.
 
 ## 📊 Estatísticas
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Leaffar0&show_icons=true&theme=github_dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Leaffar0&show_icons=true&theme=github_dark&cache_seconds=0)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Leaffar0&layout=compact&theme=github_dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Leaffar0&layout=compact&theme=github_dark&cache_seconds=0)
 
 ## 🚀 Projetos
 
