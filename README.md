@@ -32,4 +32,6 @@ Meu nome é Rafael.
 
 ## 📫 Contato
 
-Em breve...
+LinkedIn: [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rafael%20Antônio-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-ant%C3%B4nio-18295a33b/)
+
+Email: rafaelantonio2505@gmail.com
