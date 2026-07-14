@@ -17,12 +17,6 @@ Meu nome é Rafael.
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 📊 Estatísticas
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Leaffar0&show_icons=true&theme=github_dark&cache_seconds=0)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Leaffar0&layout=compact&theme=github_dark&cache_seconds=0)
-
 ## 🚀 Projetos
 
 - Sistemas em C
