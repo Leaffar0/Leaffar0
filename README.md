@@ -31,4 +31,4 @@ Meu nome é Rafael.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rafael%20Antônio-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-ant%C3%B4nio-18295a33b/)
 
-![GMAIL](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white) rafaelantonio2505@gmail.com
+https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white rafaelantonio2505@gmail.com
