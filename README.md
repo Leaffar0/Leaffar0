@@ -6,8 +6,9 @@ Meu nome é Rafael.
 
 💻 Atualmente estudando:
 - Linguagem C
+- Linguagem C++
 - Banco de Dados
-- Desenvolvimento Web
+- Sistemas Operacionais
 - Estruturas de Dados
 
 ## 🛠 Tecnologias
